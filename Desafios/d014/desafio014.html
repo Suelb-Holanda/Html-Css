@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        table {
+            height: 200px;
+            width: 600px;
+            border-collapse: collapse;
+        }
+
+        caption {
+            font-size: 1.4em;
+            font-weight: bolder;
+            padding: 10px;
+        }
+
+        thead {
+            background-color: gray;
+            color:white;
+            text-align: center;
+        }
+         
+         .num {
+            text-align: center;
+         }
+         .mt {
+            background-color: gray;
+            color: white;
+
+         }
+
+         
+         #exatas {
+            background-color: gray;
+            color: white;
+         }
+
+         #humanas {
+            background-color: gray;
+            color: white;
+         }
+
+         #e57{
+            background-color: gray;
+            color: white;
+         }
+
+         #h57 {
+            background-color: gray;
+            color: white;
+         }
+
+        th,td{
+            border:1px solid black;
+        }
+    </style>
+</head>
+<body>
+    <h1>Desafio de tabelas parte 2</h1>
+    <table>
+        <caption>Boletim de notas</caption>
+        <thead>
+            <tr>
+                <th rowspan="2" scope="row">Área</th>
+                <th rowspan="2" scope="rowgroup">Discplinas</th>
+                <th colspan="2" scope="colgroup">notas</th>
+                <th rowspan="2" scope="rowgroup">média</th>
+            </tr>
+            <tr>
+                <th scope="rowgroup">nota 1</th>
+                <th scope="rowgroup">nota 2</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                 <th rowspan="4" scope="col">Exatas</th>
+                <td>Matematica</td>
+                <td class="num">10</td>
+                <td class="num">9</td>
+                <td class="num">19</td>
+            </tr>
+            <tr>
+                <td>Física</td>
+                <td class="num">10</td>
+                <td class="num">9</td>
+                <td class="num">19</td>
+            </tr>
+            <tr>
+                <td>Química</td>
+                <td class="num">10</td>
+                <td class="num">9</td>
+                <td class="num">19</td>
+            </tr>
+            <tr>
+                <td>Biologia</td>
+                <td class="num">10</td>
+                <td class="num">9</td>
+                <td class="num">19</td>
+            </tr>
+            <tr>
+                <td colspan="4" id="exatas">Médias Exatas</td>
+                <td class="num" id="e57">57</td>
+            </tr>
+            <tr>
+                <th rowspan="2" scope="col">Humanas</th>
+                <td>Historia</td>
+                <td class="num">10</td>
+                <td class="num">9</td>
+                <td class="num">19</td>
+            </tr>
+            <tr>
+                <td>Geografia</td>
+                <td class="num">10</td>
+                <td class="num">9</td>
+                <td class="num">19</td>
+            </tr>
+            <tr>
+                <td colspan="4" id="humanas" class="mt">Médias Humanas</td>
+                <td class="num" id="h57">57</td>
+            </tr>
+        </tbody>
+    </table>
+    
+</body>
+</html>
